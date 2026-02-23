@@ -1,0 +1,86 @@
+/* 整體容器設定 */
+.kanahei-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: "Helvetica Neue", "Arial", "Microsoft JhengHei", sans-serif;
+    color: #5A4A42; /* 深咖啡色，比純黑更溫柔 */
+    line-height: 1.6;
+}
+
+/* 主體設定 */
+.conan-main {
+    font-family: "Noto Sans TC", sans-serif;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    color: #222;
+}
+
+/* 標題區 */
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    color: #0066cc;
+    font-weight: bold;
+}
+
+/* 區段通用 */
+section {
+    margin-bottom: 40px;
+}
+
+section h2 {
+    border-left: 6px solid #0066cc;
+    padding-left: 12px;
+    margin-bottom: 16px;
+    font-size: 1.6rem;
+}
+
+/* 簡介 */
+.intro p {
+    line-height: 1.8;
+}
+
+/* 專長卡片 */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: #f5f8ff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+}
+
+.skill-card h3 {
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+/* 名言 */
+.quote blockquote {
+    background: #003366;
+    color: #fff;
+    padding: 24px;
+    text-align: center;
+    font-size: 1.5rem;
+    border-radius: 12px;
+    letter-spacing: 2px;
+}

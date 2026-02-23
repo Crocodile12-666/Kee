@@ -1,0 +1,32 @@
+/* 興趣區塊 */
+.hobby {
+    margin-bottom: 50px;
+}
+
+.hobby-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.hobby-card {
+    background: #ffffff;
+    border: 2px dashed #0066cc;
+    padding: 20px;
+    border-radius: 16px;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.hobby-card:hover {
+    background: #eef5ff;
+    transform: translateY(-5px);
+}
+
+.hobby-card h3 {
+    color: #004a99;
+    margin-bottom: 10px;
+}
+
+.hobby-card p {
+    line-height: 1.7;
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="album.css">
+    <style>
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">處二忠 孔昭智</a></h1>
+        <nav>
+            <ul>
+                <li><a href="about.html">關於我</a></li>
+                <li><a href="hobit.html">我的興趣</a></li>
+                <li><a href="skill.html">我的專長</a></li>
+                <li><a href="album.html">我的相簿</a></li>
+                <li><a href="contact.html">聯絡我</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div id="box1">
+        <aside>
+        <div id="photo">
+              <img src="image/01.jpg" alt="">
+        </div>
+            
+            <p><b>姓名：</b>柯南</p>
+            <p><b>星座：</b>金牛座</p>
+            <p><b>生日：</b>5月4日</p>
+            <p id="a_text"><b>簡介：</b>名偵探</p>
+        </aside>
+    <main>
+        <main>
+            <section class="gallery-header">
+                <h2>我的相簿</h2>
+                <p><au>
+                名偵探柯南</6></p>
+            </section>
+       
+            <section class="image-gallery">
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="image/14.jpg" alt="" data-full="image/14.jpg">
+                        <div class="caption"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/15.jpeg" alt="" data-full="image/15.jpeg">
+                        <div class="caption"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/16.jpg" alt="" data-full="image/16.jpg">
+                        <div class="caption"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/17.jpg" alt="" data-full="image/17.jpg">
+                        <div class="caption"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/18.jpg" alt="" data-full="image/18.jpg">
+                        <div class="caption"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="image/19.jpg" alt="" data-full="image/19.jpg">
+                        <div class="caption"></div>
+                    </div>
+                    </div>
+            </section>
+       
+            <div id="lightbox" class="lightbox">
+                <span class="close-btn">&times;</span>
+                <img class="lightbox-content" id="lightbox-img" src="" alt="">
+                <div id="lightbox-caption" class="lightbox-caption"></div>
+            </div>
+        </main>
+       
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const galleryItems = document.querySelectorAll('.gallery-item img');
+                const lightbox = document.getElementById('lightbox');
+                const lightboxImg = document.getElementById('lightbox-img');
+                const lightboxCaption = document.getElementById('lightbox-caption');
+                const closeBtn = document.querySelector('.close-btn');
+       
+                galleryItems.forEach(item => {
+                    item.addEventListener('click', () => {
+                        lightbox.style.display = 'flex';
+                        lightboxImg.src = item.dataset.full; // 使用 data-full 屬性獲取大圖連結
+                        lightboxCaption.innerHTML = item.alt;
+                    });
+                });
+       
+                closeBtn.addEventListener('click', () => {
+                    lightbox.style.display = 'none';
+                });
+       
+                // 點擊燈箱外部區域也關閉
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) {
+                        lightbox.style.display = 'none';
+                    }
+                });
+       
+                // 鍵盤 ESC 關閉燈箱
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+                        lightbox.style.display = 'none';
+                    }
+                });
+            });
+        </script>   
+    </main>
+    </div>
+    
+<footer>
+    <p>Copyright © Rouchen All Rights Reserved. Designed By 孔昭智</p>
+</footer>
+
+</body>
+</html>
